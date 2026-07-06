@@ -1,0 +1,51 @@
+<div class="container">
+    <h1 class="mt-3">Blog Post List</h1>
+    <div class="d-flex justify-content-end mt-3">
+        <a class="btn btn-primary" [routerLink] = "['/admin/blogposts/add']">
+            Add Blog Post 
+        </a>
+    </div>
+    <div class="mt-3">
+        @if (isLoading())
+        {
+            <p>Loading...</p>
+        }
+        @else {
+            @if(error())
+            {
+                <p class="">There is Error...</p>
+            }
+            @else{
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Short Description</th>
+                            <th>ImageUrl</th>      
+                            <th>Category</th>
+                            <th>Action</th>                      
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @for (blogPosts of response();track blogPosts.Id)
+                        {
+                            <tr>
+                                <td>{{blogPosts.Title}}</td>
+                                <td>{{blogPosts.ShortDescription}}</td>
+                                <td>{{blogPosts.FeaturedImageUrl}}</td>
+                                <td>
+                                    @for (Category of blogPosts.Categories ; track Category.Id){
+                                    <span class="badge text-bg-secondary">{{Category.Name}}</span>
+                                }
+                                </td>
+                                <td>
+                                    <a class="btn btn-light" [routerLink]="['/admin/blogposts/edit',blogPosts.Id]">Edit</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+        }
+    </div>      
+</div>

@@ -1,0 +1,43 @@
+<div class="container">
+    <h1 class="mt-3">Category List</h1>
+
+    <div class="d-flex justify-content-end mt-3">
+        <a [routerLink] ="['/admin','categories','add']" class="btn btn-primary">Add Cagtegory</a>
+    </div>
+    <div>
+        @if (isLoading())
+        {
+            <p>Loading...</p>
+        }
+        @else {
+            @if(isError())
+            {
+                <p class="text-danger">Error...</p>
+            }
+            @else{
+                <table class="table table-bordered mt-3">
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>UrlHandle</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @for (category of categoryLst(); track category.Id ){
+                            <tr>                                
+                                <td>{{category.Id}}</td>
+                                <td>{{category.Name}}</td>
+                                <td>{{category.UrlHandle}}</td>
+                                <td>
+                                    <a class="btn btn-light" [routerLink]="['/admin/categories/edit',category.Id]">Edit</a>
+                                </td>
+                            </tr>                    
+                        }        
+                    </tbody>                    
+                </table>                
+            }
+        }
+    </div>
+</div>

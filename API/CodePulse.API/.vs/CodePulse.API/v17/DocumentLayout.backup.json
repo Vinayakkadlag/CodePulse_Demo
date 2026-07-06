@@ -1,0 +1,438 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\repositories\\implemenatation\\blogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repositories\\implemenatation\\blogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\repositories\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repositories\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\repositories\\interface\\iblogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repositories\\interface\\iblogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\repositories\\implemenatation\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repositories\\implemenatation\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\repositories\\interface\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repositories\\interface\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dto\\blogimagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\blogimagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dto\\uploadimagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\uploadimagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\domain\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\domain\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\repositories\\implemenatation\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repositories\\implemenatation\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\repositories\\interface\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repositories\\interface\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\codepulse.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\codepulse.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dto\\createblogpostrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dto\\createblogpostrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\migrations\\authdb\\20260607072313_initial migration for auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\authdb\\20260607072313_initial migration for auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|d:\\vinayak\\udemy\\codepulse\\api\\codepulse.api\\codepulse.api\\migrations\\20260616175837_adding blogimagedomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63AAC42E-EBEE-477E-B70A-9AB9C84D78A3}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\20260616175837_adding blogimagedomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Program.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Program.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Program.cs",
+              "RelativeToolTip": "CodePulse.API\\Program.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T05:59:30.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlogpostsController.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\BlogpostsController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\BlogpostsController.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\BlogpostsController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\BlogpostsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAGEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:09:20.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogpostRepository.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Implemenatation\\BlogpostRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repositories\\Implemenatation\\BlogpostRepository.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Implemenatation\\BlogpostRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repositories\\Implemenatation\\BlogpostRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T20:21:30.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\ImagesController.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\ImagesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T18:00:44.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CodePulse.API\\appsettings.json",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\appsettings.json",
+              "RelativeToolTip": "CodePulse.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T06:19:44.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CodePulse.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T06:38:29.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CodePulse.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CodePulse.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwBoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T06:25:58.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:55:17.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:09:53.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BlogImageDto.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\BlogImageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T18:41:58.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260616175837_Adding BlogImageDomain.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Migrations\\20260616175837_Adding BlogImageDomain.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\20260616175837_Adding BlogImageDomain.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Migrations\\20260616175837_Adding BlogImageDomain.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\20260616175837_Adding BlogImageDomain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T17:58:37.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBlogpostRepository.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\IBlogpostRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repositories\\Interface\\IBlogpostRepository.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\IBlogpostRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repositories\\Interface\\IBlogpostRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T10:23:30.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IImageRepository.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\IImageRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repositories\\Interface\\IImageRepository.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\IImageRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repositories\\Interface\\IImageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T18:15:33.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ImageRepository.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Implemenatation\\ImageRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repositories\\Implemenatation\\ImageRepository.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Implemenatation\\ImageRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repositories\\Implemenatation\\ImageRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwCIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T18:18:00.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UploadImageRequest.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\UploadImageRequest.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\UploadImageRequest.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\UploadImageRequest.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\UploadImageRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T20:39:30.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlogImage.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\Domain\\BlogImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T17:49:17.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260607072313_Initial Migration For Auth.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDb\\20260607072313_Initial Migration For Auth.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\AuthDb\\20260607072313_Initial Migration For Auth.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDb\\20260607072313_Initial Migration For Auth.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\AuthDb\\20260607072313_Initial Migration For Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T07:23:13.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T06:53:35.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\LoginResponseDto.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\LoginResponseDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T07:54:09.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITokenRepository.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\ITokenRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repositories\\Interface\\ITokenRepository.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Interface\\ITokenRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repositories\\Interface\\ITokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:41:15.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TokenRepository.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Implemenatation\\TokenRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repositories\\Implemenatation\\TokenRepository.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repositories\\Implemenatation\\TokenRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repositories\\Implemenatation\\TokenRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIBQwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:44:00.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CodePulse.API",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\CodePulse.API.csproj",
+              "RelativeDocumentMoniker": "CodePulse.API\\CodePulse.API.csproj",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\CodePulse.API.csproj",
+              "RelativeToolTip": "CodePulse.API\\CodePulse.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T17:01:59.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\LoginRequestDto.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\LoginRequestDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T07:43:36.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateBlogpostRequestDto.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\CreateBlogpostRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\CreateBlogpostRequestDto.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\CreateBlogpostRequestDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\CreateBlogpostRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T07:54:19.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTO\\RegisterRequestDto.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTO\\RegisterRequestDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTO\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T06:55:28.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Data\\AuthDbContext.cs",
+              "ToolTip": "D:\\Vinayak\\Udemy\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "CodePulse.API\\Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:27:31.58Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
